@@ -15,12 +15,23 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+## Hi there 👋
+
 ### 🎓 Certificates
 
 <p align="center">
   <a href="https://coursera.org/verify/40TYF4Y6F206" target="_blank">
     <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Coursera-Logo_600x600.svg" width="100" alt="Coursera Logo"><br>
     <b>Fundamentals of UI/UX Design</b><br>
+    <i>Authorized by Microsoft &amp; Offered through Coursera</i><br>
+    <sub>👉 Click here to verify the certificate</sub>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://coursera.org/verify/M6TQGJT4CBMS" target="_blank">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Coursera-Logo_600x600.svg" width="100" alt="Coursera Logo"><br>
+    <b>Designing for User Experience</b><br>
     <i>Authorized by Microsoft &amp; Offered through Coursera</i><br>
     <sub>👉 Click here to verify the certificate</sub>
   </a>
