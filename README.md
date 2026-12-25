@@ -19,7 +19,7 @@ Here are some ideas to get you started:
 
 <p align="center">
   <a href="https://coursera.org/verify/T59FSEPZIBKN" target="_blank">
-    <img src="certificates/figma-ai-certificate.jpg" width="640" alt="Figma AI: Productivity Tools for Designers certificate"><br>
+    <img src="certificates/figma-ai-certificate.jpg" width="420" alt="Figma AI: Productivity Tools for Designers certificate"><br>
     <b>Figma AI: Productivity Tools for Designers</b><br>
     <i>Authorized by SkillsBooster Academy &amp; Offered through Coursera</i><br>
     <sub>👉 Click here to verify the certificate</sub>
