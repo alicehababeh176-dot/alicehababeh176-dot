@@ -18,6 +18,15 @@ Here are some ideas to get you started:
 ### 🎓 Certificates
 
 <p align="center">
+  <a href="https://coursera.org/verify/28G6BNNK8NB4" target="_blank">
+    <img src="certificates/user-interface-design-prototyping-certificate.jpg" width="420" alt="User Interface Design and Prototyping certificate"><br>
+    <b>User Interface Design and Prototyping</b><br>
+    <i>Authorized by Microsoft &amp; Offered through Coursera</i><br>
+    <sub>👉 Click here to verify the certificate</sub>
+  </a>
+</p>
+
+<p align="center">
   <a href="https://coursera.org/verify/T59FSEPZIBKN" target="_blank">
     <img src="certificates/figma-ai-certificate.jpg" width="420" alt="Figma AI: Productivity Tools for Designers certificate"><br>
     <b>Figma AI: Productivity Tools for Designers</b><br>
