@@ -36,18 +36,18 @@ Here are some ideas to get you started:
 </p>
 
 <p align="center">
-  <a href="https://coursera.org/verify/40TYF4Y6F206" target="_blank">
-    <img src="certificates/ux-fundamentals-certificate.jpg" width="420" alt="Fundamentals of UI/UX Design certificate"><br>
-    <b>Fundamentals of UI/UX Design</b><br>
+  <a href="https://coursera.org/verify/M6TQGJT4CBMS" target="_blank">
+    <img src="certificates/designing-for-ux-certificate.jpg" width="420" alt="Designing for User Experience certificate"><br>
+    <b>Designing for User Experience</b><br>
     <i>Authorized by Microsoft &amp; Offered through Coursera</i><br>
     <sub>👉 Click here to verify the certificate</sub>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://coursera.org/verify/M6TQGJT4CBMS" target="_blank">
-    <img src="certificates/designing-for-ux-certificate.jpg" width="420" alt="Designing for User Experience certificate"><br>
-    <b>Designing for User Experience</b><br>
+  <a href="https://coursera.org/verify/40TYF4Y6F206" target="_blank">
+    <img src="certificates/ux-fundamentals-certificate.jpg" width="420" alt="Fundamentals of UI/UX Design certificate"><br>
+    <b>Fundamentals of UI/UX Design</b><br>
     <i>Authorized by Microsoft &amp; Offered through Coursera</i><br>
     <sub>👉 Click here to verify the certificate</sub>
   </a>
